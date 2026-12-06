@@ -1,0 +1,8 @@
+HUONG DAN SU DUNG WEB KY YEU 12A5 - THPT TAY NAM
+===============================================
+1. Giai nen file ky-yeu-12a5.zip ra mot thu muc tren may tinh.
+2. Nhan dup vao file index.html de mo truc tiep bang trinh duyet (Chrome, Edge, Safari...).
+3. Luu y:
+   - Can co ket noi Internet de tai Tailwind CSS, React, Framer Motion va cac tai nguyen .heic / video1.mp4 / Am thanh.mp3 tu Google Drive.
+   - Dam bao thu muc Drive "Website tin hoc - 3N1P" da bat quyen chia se "Bat ky ai co duong lien ket" (Anyone with the link).
+   - Neu muon phat nhac nen offline tu may, bam vao thanh nhac "Am thanh.mp3" o goc duoi ben trai -> chon "Chon file".
